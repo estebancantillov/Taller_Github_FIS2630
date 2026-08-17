@@ -12,8 +12,7 @@
 
 | Integrante | Rol Scrum | Perfil de GitHub |
 |---|---|---|
-| Estudiante 1 | rol | [https://github.com/usuario](https://github.com/usuario) |
-| Estudiante 2 | rol | [https://github.com/usuario](https://github.com/usuario) |
+| Sergio | Proyect Owner| https://github.com/ch3cho33 |
 
 ---
 
