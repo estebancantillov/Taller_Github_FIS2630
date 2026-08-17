@@ -12,8 +12,8 @@
 
 | Integrante | Rol Scrum | Perfil de GitHub |
 |---|---|---|
-| Estudiante 1 | rol | [https://github.com/usuario](https://github.com/usuario) |
-| Estudiante 2 | rol | [https://github.com/usuario](https://github.com/usuario) |
+| Juan david  | Q&A tester | juandavidbotero242008 |
+
 
 ---
 
